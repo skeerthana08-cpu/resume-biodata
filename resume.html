@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Keerthana S</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Site Header & Navigation -->
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="site-brand">
+                <a href="index.html">
+                    <h1>Keerthana S</h1>
+                    <p>B.E. in Computer Science &amp; Engineering &bull; Aspiring Cloud &amp; DevOps Engineer</p>
+                </a>
+            </div>
+
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+                Menu
+            </button>
+
+            <nav class="main-nav" id="main-nav" aria-label="Main Navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resume.html" class="active">Resume</a></li>
+                    <li><a href="biodata.html">Bio-data</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Resume Content -->
+    <main class="page-wrapper">
+        <div class="container">
+            <div class="page-title-bar">
+                <h2>Resume</h2>
+                <button type="button" class="btn btn-outline btn-small no-print" id="print-page-btn">
+                    Print Resume
+                </button>
+            </div>
+
+            <!-- Resume Contact Summary (also displays cleanly when printed) -->
+            <div class="resume-header">
+                <h3>Keerthana S</h3>
+                <p>Bachelor of Engineering (BE) in Computer Science and Engineering</p>
+                <p>PES Institute of Technology and Management, NH 206, Sagar Road, Shivamogga, Karnataka</p>
+                <p class="resume-contact-line">
+                    <span><strong>Email:</strong> <a href="mailto:skeerthana0826@gmail.com">skeerthana0826@gmail.com</a></span>
+                    <span><strong>Phone:</strong> <a href="tel:7619382985">7619382985</a></span>
+                </p>
+            </div>
+
+            <!-- Career Objective -->
+            <section class="section">
+                <h2>Career Objective</h2>
+                <p>
+                    To begin a career in Cloud Computing and DevOps Engineering where I can apply my
+                    Computer Science and Engineering background, strengthen my skills in C Programming,
+                    Python, and AWS, and contribute reliably to an engineering team while continuing to learn.
+                </p>
+            </section>
+
+            <!-- Educational Qualification -->
+            <section class="section">
+                <h2>Educational Qualification</h2>
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Degree</th>
+                                <th>Institution</th>
+                                <th>Location</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Bachelor of Engineering (BE) in Computer Science and Engineering</td>
+                                <td>PES Institute of Technology and Management</td>
+                                <td>NH 206, Sagar Road, Shivamogga, Karnataka</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Technical Skills -->
+            <section class="section">
+                <h2>Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-group">
+                        <h3>Skills</h3>
+                        <ul>
+                            <li>C Programming</li>
+                            <li>Python</li>
+                            <li>AWS <span class="skill-note">(Currently Learning)</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Areas of Interest</h3>
+                        <ul>
+                            <li>Cloud Computing</li>
+                            <li>DevOps Engineering</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects -->
+            <section class="section">
+                <h2>Projects</h2>
+
+                <div class="project-item">
+                    <h3>AI-Based Fake Job/Internship Detection System (JobShield AI)</h3>
+                    <p>
+                        An AI-based system designed to identify potentially fraudulent job and internship
+                        postings. It analyses job descriptions using machine learning techniques and
+                        verification checks to help users identify suspicious opportunities.
+                    </p>
+                    <div class="project-tech-block">
+                        <span class="project-tech-label">Technologies Used</span>
+                        <ul class="tech-tags">
+                            <li>Python</li>
+                            <li>Machine Learning</li>
+                            <li>TF-IDF</li>
+                            <li>Logistic Regression</li>
+                            <li>FastAPI</li>
+                            <li>React</li>
+                            <li>MySQL</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-small project-toggle-btn no-print">
+                        Show Details
+                    </button>
+                    <div class="project-extra">
+                        <p><strong>Overview:</strong> Analyses job descriptions using machine learning techniques and verification checks to help identify suspicious job and internship opportunities.</p>
+                        <p><strong>Stack Summary:</strong> Python, Machine Learning, TF-IDF, Logistic Regression, FastAPI, React, and MySQL.</p>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <h3>Smart Parking Management System</h3>
+                    <p>
+                        A database-based parking management system designed to organize parking slots and
+                        manage vehicle parking information efficiently.
+                    </p>
+                    <div class="project-tech-block">
+                        <span class="project-tech-label">Technologies Used</span>
+                        <ul class="tech-tags">
+                            <li>Python</li>
+                            <li>MySQL</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-small project-toggle-btn no-print">
+                        Show Details
+                    </button>
+                    <div class="project-extra">
+                        <p><strong>Overview:</strong> Database-based system built to organize parking slots and manage vehicle parking information.</p>
+                        <p><strong>Stack Summary:</strong> Python, MySQL, HTML, CSS, and JavaScript.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!--
+            Optional section: uncomment and fill in when verified certifications or achievements are ready.
+            <section class="section">
+                <h2>Certifications &amp; Achievements</h2>
+                <ul>
+                    <li>Certification or Achievement Title &ndash; Issuing Organization (Year)</li>
+                </ul>
+            </section>
+            -->
+        </div>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+        <p>&copy; <span id="current-year">2026</span> Keerthana S. All rights reserved.</p>
+        <p class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+            <a href="contact.html">Contact</a>
+        </p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

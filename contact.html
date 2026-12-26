@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Keerthana S</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Site Header & Navigation -->
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="site-brand">
+                <a href="index.html">
+                    <h1>Keerthana S</h1>
+                    <p>B.E. in Computer Science &amp; Engineering &bull; Aspiring Cloud &amp; DevOps Engineer</p>
+                </a>
+            </div>
+
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+                Menu
+            </button>
+
+            <nav class="main-nav" id="main-nav" aria-label="Main Navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="biodata.html">Bio-data</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Contact Content -->
+    <main class="page-wrapper">
+        <div class="container">
+            <div class="page-title-bar">
+                <h2>Contact</h2>
+            </div>
+
+            <p class="muted-text">
+                Thank you for visiting. You can reach me directly using the email or phone number below.
+            </p>
+
+            <div class="contact-layout">
+                <!-- Direct Contact Details -->
+                <div class="contact-details-box">
+                    <h3>Direct Contact</h3>
+
+                    <div class="contact-item">
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:skeerthana0826@gmail.com" id="email-address">skeerthana0826@gmail.com</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-label">Phone</span>
+                        <a href="tel:7619382985">7619382985</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-label">Institution</span>
+                        <span>PES Institute of Technology and Management, Shivamogga</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-label">Location</span>
+                        <span>NH 206, Sagar Road, Shivamogga, Karnataka</span>
+                    </div>
+
+                    <div class="btn-row">
+                        <button type="button" class="btn btn-primary" id="show-contact-note-btn">
+                            Show Availability Note
+                        </button>
+                        <button type="button" class="btn btn-outline btn-small" id="copy-email-btn">
+                            Copy Email
+                        </button>
+                        <span class="status-text" id="copy-status" role="status" aria-live="polite"></span>
+                    </div>
+
+                    <div class="interactive-note" id="contact-note-box">
+                        <p>
+                            Open to connecting regarding Cloud Computing and DevOps Engineering opportunities.
+                            Email is the most reliable way to reach me.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Validated Contact Form (static site — no backend delivery) -->
+                <div class="contact-form-box">
+                    <h3>Prepare a Message</h3>
+                    <p class="form-hint">
+                        Form inputs are validated in your browser. Because this website has no backend mail
+                        service configured, submitting validates your details and prepares a Gmail Compose
+                        draft (with a mailto fallback) rather than sending the email automatically.
+                    </p>
+
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="sender-name">Full Name</label>
+                            <input type="text" id="sender-name" name="senderName" placeholder="Your full name">
+                            <span class="error-text" id="name-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sender-email">Email Address</label>
+                            <input type="email" id="sender-email" name="senderEmail" placeholder="name@example.com">
+                            <span class="error-text" id="email-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sender-subject">Subject <span class="skill-note">(Optional)</span></label>
+                            <input type="text" id="sender-subject" name="senderSubject" placeholder="Subject of your message">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sender-message">Message</label>
+                            <textarea id="sender-message" name="senderMessage" placeholder="Write your message here..."></textarea>
+                            <span class="error-text" id="message-error"></span>
+                        </div>
+
+                        <div class="btn-row">
+                            <button type="submit" class="btn btn-primary" id="submit-msg-btn">
+                                Validate &amp; Prepare Email
+                            </button>
+                            <button type="reset" class="btn btn-outline" id="reset-form-btn">
+                                Clear
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Shown after validation; never claims backend delivery -->
+                    <div class="form-notice" id="form-result-notice" role="status" aria-live="polite"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+        <p>&copy; <span id="current-year">2026</span> Keerthana S. All rights reserved.</p>
+        <p class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+            <a href="contact.html">Contact</a>
+        </p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
